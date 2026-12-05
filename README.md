@@ -114,6 +114,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [CoinPayments](https://docs.coinpayments.net/) | Merchant checkout, wallets, and payment callbacks | Free to integrate; transaction fees apply | `apiKey` | [Docs](https://docs.coinpayments.net/) |
 | [Coinremitter](https://api.coinremitter.com/docs) | Merchant wallets, invoices, addresses, and withdrawals | Free plan with limited features and request caps | `apiKey` | [Docs](https://api.coinremitter.com/docs) |
 | [CryptAPI](https://docs.cryptapi.io/) | Non-custodial crypto checkout and payment callbacks | No monthly fee; processor and network fees apply | No | [Docs](https://docs.cryptapi.io/) |
+| [NoncePay](https://noncepay.app/docs/v2/) | Non-custodial crypto checkout, deposit addresses, and signed webhooks | Free to integrate with no sign-up or API key; 1% per forwarded payment plus network fees | No | [Docs](https://noncepay.app/docs/v2/) |
 | [NOWPayments](https://nowpayments.io/help/api) | Crypto invoices, payouts, subscriptions, and conversions | Free to integrate; processor fees apply | `apiKey` | [Docs](https://nowpayments.io/help/api) |
 | [OpenNode](https://developers.opennode.com/reference) | Bitcoin checkout, Lightning invoices, and payouts | Sandbox available for testing | `apiKey` | [Docs](https://developers.opennode.com/reference) |
 

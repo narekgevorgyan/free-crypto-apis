@@ -152,6 +152,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [Dune API](https://docs.dune.com/api-reference/overview/introduction) | Query results, dashboards, and decoded on-chain analytics | Free developer access with API key | `apiKey` | [Docs](https://docs.dune.com/api-reference/overview/introduction) |
 | [Flipside API](https://docs.flipsidecrypto.xyz/) | SQL-based blockchain analytics and query results | Free developer access with API key | `apiKey` | [Docs](https://docs.flipsidecrypto.xyz/) |
 | [Glassnode](https://docs.glassnode.com/) | On-chain charts, indicators, and market metrics | Free plan exists for selected metrics | `apiKey` | [Docs](https://docs.glassnode.com/) |
+| [IsMarketUp Climate](https://ismarketup.com/climate) | Daily crypto market index from -4 to +4, with full history | Public no-key endpoints, up to 100 requests per minute | No | [Docs](https://ismarketup.com/climate) |
 | [LunarCrush](https://lunarcrush.ai/mdx/api/public/category/list) | Social, influencer, and community metrics | Free developer tier with API key | `apiKey` | [Docs](https://lunarcrush.ai/mdx/api/public/category/list) |
 | [Messari](https://docs.messari.io/introduction) | Research, asset intel, and market dashboards | Free access exists for a limited subset of endpoints | `apiKey` | [Docs](https://docs.messari.io/introduction) |
 

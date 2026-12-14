@@ -154,6 +154,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [Glassnode](https://docs.glassnode.com/) | On-chain charts, indicators, and market metrics | Free plan exists for selected metrics | `apiKey` | [Docs](https://docs.glassnode.com/) |
 | [LunarCrush](https://lunarcrush.ai/mdx/api/public/category/list) | Social, influencer, and community metrics | Free developer tier with API key | `apiKey` | [Docs](https://lunarcrush.ai/mdx/api/public/category/list) |
 | [Messari](https://docs.messari.io/introduction) | Research, asset intel, and market dashboards | Free access exists for a limited subset of endpoints | `apiKey` | [Docs](https://docs.messari.io/introduction) |
+| [SentEdge](https://www.sentedge.com/documentation) | Cryptocurrency sentiment scores, activity metrics, and bot-likelihood analysis | Free tier with 750 requests per month and API key | `apiKey` | [Docs](https://www.sentedge.com/documentation) |
 
 ## Methodology
 

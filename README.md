@@ -24,6 +24,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 ### Market Data
 | API | What It Is Good For | Free Plan | Auth | Docs |
 |---|---|---|---|---|
+| [Bitpont](https://www.bitpont.com/developers/free-access/) | GMX market addresses and long and short open interest on Arbitrum | Public market snapshots need no API key and share rate limits | `Mixed` | [Docs](https://www.bitpont.com/developers/api-reference/) |
 | [Brave New Coin](https://bravenewcoin.com/developers) | Institutional-style market and benchmark data | Sandbox or trial access for testing | `apiKey` | [Docs](https://bravenewcoin.com/developers) |
 | [Chainlink Data Feeds](https://dev.chain.link/) | Oracle price feeds and on-chain market data | Public docs and free developer resources | No | [Docs](https://dev.chain.link/) |
 | [CoinAPI](https://docs.coinapi.io/) | Unified exchange data, quotes, and OHLCV | Free trial credits with API key | `apiKey` | [Docs](https://docs.coinapi.io/) |

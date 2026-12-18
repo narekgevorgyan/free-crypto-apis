@@ -27,6 +27,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [Brave New Coin](https://bravenewcoin.com/developers) | Institutional-style market and benchmark data | Sandbox or trial access for testing | `apiKey` | [Docs](https://bravenewcoin.com/developers) |
 | [Chainlink Data Feeds](https://dev.chain.link/) | Oracle price feeds and on-chain market data | Public docs and free developer resources | No | [Docs](https://dev.chain.link/) |
 | [CoinAPI](https://docs.coinapi.io/) | Unified exchange data, quotes, and OHLCV | Free trial credits with API key | `apiKey` | [Docs](https://docs.coinapi.io/) |
+| [CoinBeacon](https://coinbeacon.io/docs/api) | Funding rates, liquidations, open interest, OHLCV candles, and a 135-metric screener | Free API key covers all 53 endpoints, with a daily credit allowance, for non-commercial use | `apiKey` | [Docs](https://coinbeacon.io/docs/api) |
 | [CoinCap](https://docs.coincap.io/) | Real-time prices, market caps, and assets | Public no-key endpoints | No | [Docs](https://docs.coincap.io/) |
 | [CoinGecko](https://docs.coingecko.com/) | Prices, markets, exchanges, and historical charts | Free demo/API-key plan for low-volume use | `apiKey` | [Docs](https://docs.coingecko.com/) |
 | [CoinGlass API](https://docs.coinglass.com/reference/getting-started-with-your-api) | Derivatives, liquidations, open interest, and market sentiment | Free developer tier with API key | `apiKey` | [Docs](https://docs.coinglass.com/reference/getting-started-with-your-api) |

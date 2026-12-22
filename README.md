@@ -131,6 +131,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [GetBlock](https://getblock.io/docs/) | Multi-chain RPC nodes and Web3 infrastructure | Free daily requests with API key | `apiKey` | [Docs](https://getblock.io/docs/) |
 | [Helius](https://www.helius.dev/docs) | Solana RPC, webhooks, indexing, and enhanced txs | Free developer tier with API key | `apiKey` | [Docs](https://www.helius.dev/docs) |
 | [Infura](https://docs.metamask.io/services/) | Ethereum and multichain RPC, IPFS, and add-ons | Free tier with daily credits | `apiKey` | [Docs](https://docs.metamask.io/services/) |
+| [Nano Node RPC](https://docs.nano.org/commands/rpc-protocol/) | Nano (XNO) balances, account history, blocks, and broadcasting | Open-source node is free to self-host; community-run public nodes answer without a key | No | [Docs](https://docs.nano.org/commands/rpc-protocol/) |
 | [PolygonScan](https://docs.polygonscan.com/) | Polygon explorer data, tokens, and tx history | Free tier with API key and call limits | `apiKey` | [Docs](https://docs.polygonscan.com/) |
 | [QuickNode](https://www.quicknode.com/docs) | Managed RPC, Streams, and chain add-ons | Free developer tier with API key | `apiKey` | [Docs](https://www.quicknode.com/docs) |
 | [Solana JSON-RPC](https://solana.com/docs/rpc) | Solana RPC methods, blocks, and transactions | Public endpoints exist; dedicated providers scale better | No | [Docs](https://solana.com/docs/rpc) |

@@ -64,6 +64,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 | [MEXC Spot API](https://mexcdevelop.github.io/apidocs/spot_v3_en/) | Spot market data and order automation | Public market data; trading needs API keys | `Mixed` | [Docs](https://mexcdevelop.github.io/apidocs/spot_v3_en/) |
 | [OKX API](https://www.okx.com/docs-v5/en/) | Spot, futures, funding, and account actions | Public market data; private routes need keys | `Mixed` | [Docs](https://www.okx.com/docs-v5/en/) |
 | [Poloniex API](https://api-docs.poloniex.com/spot/api/) | Spot market data, lending, and orders | Public market data; private routes need keys | `Mixed` | [Docs](https://api-docs.poloniex.com/spot/api/) |
+| [Silent.Exchange API](https://silent.exchange/developers) | No-account crypto swaps for wallets and apps: coin list, estimates, trade creation, and status | Public no-key coin list endpoint (30 requests/min, CORS); estimate and trade routes need a key issued on request | `Mixed` | [Docs](https://silent.exchange/developers) |
 | [WhiteBIT API](https://docs.whitebit.com/) | Spot, futures, public books, and trading | Public market data; private routes need keys | `Mixed` | [Docs](https://docs.whitebit.com/) |
 
 ### Wallets & Portfolio

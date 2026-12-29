@@ -44,6 +44,7 @@ This catalog focuses on APIs that are practical to try for free, whether through
 ### Exchange & Trading
 | API | What It Is Good For | Free Plan | Auth | Docs |
 |---|---|---|---|---|
+| [BBX DEX API](https://dex.bbx.com/api-docs) | Spot and perpetual market data, order books, and funding rates | Public no-key market data; trading needs an API key | `Mixed` | [Docs](https://dex.bbx.com/api-docs) |
 | [Binance Spot API](https://developers.binance.com/docs/binance-spot-api-docs/rest-api) | Spot market data, order books, and trading bots | Public market data; trading needs account keys | `Mixed` | [Docs](https://developers.binance.com/docs/binance-spot-api-docs/rest-api) |
 | [Binance USD-M Futures API](https://developers.binance.com/docs/derivatives/usds-margined-futures/general-info) | Perpetual futures data and execution | Public market data; private routes need keys | `Mixed` | [Docs](https://developers.binance.com/docs/derivatives/usds-margined-futures/general-info) |
 | [Bitfinex API](https://docs.bitfinex.com/docs/introduction) | Spot, derivatives, funding, and order books | Public market data; private routes need keys | `Mixed` | [Docs](https://docs.bitfinex.com/docs/introduction) |
